@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Juan Camilo 👋
 
-<!--
-**CamiloGallego-w/CamiloGallego-w** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desarrollador en formación  
+📍 Colombia  
+🚀 Interesado en desarrollo web y soluciones tecnológicas  
 
-Here are some ideas to get you started:
+## Tecnologías
+- PHP, JavaScript, Python  
+- HTML, CSS  
+- SQL, PostgreSQL  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí
+Soy una persona apasionada por la tecnología, con experiencia en desarrollo web y procesos comerciales. Me enfoco en aprender constantemente y en crear soluciones prácticas que aporten valor.
+
+## Contacto
+📧 gallegocandamil82@gmail.com  
+🔗 LinkedIn: /CamiloGallego-w
